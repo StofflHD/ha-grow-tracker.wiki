@@ -39,3 +39,7 @@ The user interface is available in **English** and **German**.
 4. The panel shows the **flowering week** and counts down to the **expected harvest**.
 5. Along the way you write **notes** (feeding, training, observations).
 6. After harvest: **drying**, **curing**, **finished**.
+
+## License
+
+Grow Tracker is licensed under the [GNU General Public License v3.0](https://github.com/StofflHD/ha-grow-tracker/blob/main/LICENSE).
